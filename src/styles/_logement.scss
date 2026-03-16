@@ -1,0 +1,145 @@
+.logement {
+  padding: 20px 40px;
+
+  &__info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 20px 0;
+  }
+
+  &__title {
+    color: #FF6060;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+  }
+
+  &__location {
+    color: #000;
+    font-size: 1rem;
+    margin-bottom: 15px;
+  }
+
+  &__info-left {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__info-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  &__tags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  &__tag {
+    background-color: #FF6060;
+    color: white;
+    padding: 5px 20px;
+    border-radius: 15px;
+    font-size: 0.9rem;
+  }
+
+  &__host {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+    justify-content: flex-end;
+  }
+
+  &__host-name {
+    font-size: 1rem;
+    text-align: right;
+    max-width: 100px;
+  }
+
+  &__host-img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  &__stars {
+    display: flex;
+    justify-content: flex-end;
+    gap: 5px;
+    font-size: 1.5rem;
+  }
+
+  &__collapses {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+
+    .collapse {
+      flex: 1;
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 10px 20px;
+
+    &__info {
+      flex-direction: column;
+    }
+
+    &__title {
+      font-size: 1.2rem;
+    }
+
+    &__host {
+      justify-content: flex-end;
+      flex-direction: row;
+      align-items: center;
+      margin-top: 0;
+      gap: 10px;
+    }
+
+    &__host-img {
+      width: 40px;
+      height: 40px;
+    }
+
+    &__host-name {
+      text-align: right;
+    }
+
+    &__stars {
+      justify-content: flex-start;
+    }
+
+    &__collapses {
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    &__info-right {
+      width: 100%;
+      flex-direction: row-reverse;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 15px;
+    }
+
+    &__host {
+      justify-content: flex-end;
+      flex-direction: row;
+      margin-top: 0;
+    }
+  }
+}
+
+.star--full {
+  color: #FF6060;
+}
+
+.star--empty {
+  color: #E3E3E3;
+}

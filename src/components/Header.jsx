@@ -1,15 +1,15 @@
-import { Link } from 'react-router-dom'
-import logo from '../assets/LOGO.svg'
+import { NavLink } from 'react-router-dom'
+import logo from '../assets/logo.svg'
 
 function Header() {
   return (
     <header>
-      <Link to="/">
+      <NavLink to="/">
         <img src={logo} alt="Kasa logo" className="header-logo" />
-      </Link>
+      </NavLink>
       <nav>
-        <Link to="/">Accueil</Link>
-        <Link to="/apropos">A Propos</Link>
+        <NavLink to="/" end>Accueil</NavLink>
+        <NavLink to="/apropos">A propos</NavLink>
       </nav>
     </header>
   )

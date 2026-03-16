@@ -10,12 +10,14 @@ function App() {
   return (
     <BrowserRouter>
       <Header />
-      <Routes>
-        <Route path="/" element={<Accueil />} />
-        <Route path="/logement/:id" element={<Logement />} />
-        <Route path="/apropos" element={<APropos />} />
-        <Route path="*" element={<Erreur />} />
-      </Routes>
+      <main style={{ flex: 1 }}>
+        <Routes>
+          <Route path="/" element={<Accueil />} />
+          <Route path="/logement/:id" element={<Logement />} />
+          <Route path="/apropos" element={<APropos />} />
+          <Route path="*" element={<Erreur />} />
+        </Routes>
+      </main>
       <Footer />
     </BrowserRouter>
   )

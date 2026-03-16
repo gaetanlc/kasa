@@ -1,0 +1,49 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  height: 68px;
+
+  .header-logo {
+    width: 145px;
+  }
+
+  nav {
+    display: flex;
+    gap: 60px;
+
+    a {
+      color: #000;
+      text-decoration: none;
+      font-size: 18px;
+
+      &:hover {
+        text-decoration: underline;
+        color: #FF6060;
+      }
+
+      &.active {
+        text-decoration: underline;
+      }
+    }
+  }
+
+@media (max-width: 768px) {
+    padding: 0 20px;
+    height: 68px;
+
+    .header-logo {
+      width: 145px;
+    }
+
+    nav {
+      gap: 25px;
+
+      a {
+        font-size: 13px;
+        text-transform: uppercase;
+      }
+    }
+  }
+}

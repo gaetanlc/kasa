@@ -1,0 +1,37 @@
+.erreur {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  gap: 30px;
+
+  &__code {
+    font-size: 18rem;
+    font-weight: bold;
+    color: #FF6060;
+    line-height: 1;
+  }
+
+  &__message {
+    font-size: 1.5rem;
+    color: #FF6060;
+    text-align: center;
+  }
+
+  &__link {
+    font-size: 1rem;
+    color: #000;
+    text-decoration: underline;
+  }
+
+  @media (max-width: 768px) {
+    &__code {
+      font-size: 8rem;
+    }
+
+    &__message {
+      font-size: 1.2rem;
+    }
+  }
+}

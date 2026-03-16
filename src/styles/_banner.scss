@@ -1,0 +1,60 @@
+.banner {
+  position: relative;
+  height: 223px;
+  border-radius: 25px;
+  overflow: hidden;
+  margin: 20px 40px;
+  background-size: cover;
+  background-position: center;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 25px;
+  }
+
+  p {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    color: white;
+    font-size: 50px;
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+    width: 100%;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+
+    br {
+      display: none;
+    }
+  }
+
+  @media (max-width: 768px) {
+    margin: 10px 20px;
+    height: 111px;
+    border-radius: 10px;
+
+    &::after {
+      border-radius: 10px;
+    }
+
+    p {
+      font-size: 27px;
+      left: 20px;
+      transform: translateY(-50%);
+      text-align: left;
+      width: 85%;
+      font-weight: 600;
+      white-space: normal;
+
+      br {
+        display: inline;
+      }
+    }
+  }
+}

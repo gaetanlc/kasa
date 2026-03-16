@@ -1,0 +1,16 @@
+.gallery {
+  background-color: #F6F6F6;
+  border-radius: 25px;
+  padding: 50px;
+  margin: 20px 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+
+@media (max-width: 768px) {
+    background-color: transparent;
+    grid-template-columns: 1fr;
+    padding: 10px 20px 30px 20px;
+    margin: 0;
+  }
+}

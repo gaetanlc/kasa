@@ -1,0 +1,30 @@
+@use 'header';
+@use 'footer';
+@use 'banner';
+@use 'card';
+@use 'accueil';
+@use 'collapse';
+@use 'erreur';
+@use 'slideshow';
+@use 'logement';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+html, body, #root {
+  min-height: 100vh;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}

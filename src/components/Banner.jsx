@@ -1,8 +1,10 @@
-import bannerImg from '../assets/banner.jpg'
+import bannerImg from '../assets/banner.png'
 
-function Banner({ texte }) {
+function Banner({ texte, image }) {
+  const bg = image || bannerImg
+
   return (
-    <div className="banner" style={{ backgroundImage: `url(${bannerImg})` }}>
+    <div className="banner" style={{ backgroundImage: `url(${bg})` }}>
       {texte && <p>{texte}</p>}
     </div>
   )
