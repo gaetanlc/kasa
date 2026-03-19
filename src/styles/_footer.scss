@@ -15,7 +15,8 @@ footer {
 
   p {
     color: white;
-    font-size: 14px;
+    font-size: 20px;
+    margin-top: 25px;
   }
 
 @media (max-width: 768px) {
@@ -27,6 +28,9 @@ footer {
 
     p {
       font-size: 11px;
+      max-width: 100px;
+      text-align: center;
+      margin-top: 0;
     }
   }
 }
